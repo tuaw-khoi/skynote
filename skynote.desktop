@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SkyNote
+Comment=Modern note-taking application with rich text editing, tags, categories, and reminders
+Exec=/usr/local/bin/skynote
+Icon=skynote
+Terminal=false
+Categories=Office;TextEditor;Utility;
+Keywords=note;notes;editor;text;writing;
+StartupNotify=true
+MimeType=text/plain;
+
