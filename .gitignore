@@ -32,3 +32,9 @@ Thumbs.db
 *.sqlite
 *.sqlite3
 
+# Build artifacts and packages (too large for git)
+*.tar.gz
+SkyNote-standalone/
+dist/
+build/
+
